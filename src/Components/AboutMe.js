@@ -67,8 +67,8 @@ export default function AboutMe () {
                     <div className="card">
                         <div className="card__image card__image--attachment"></div>
                         <div className="card__content">
-                        <div className="card__title"> Attachment Related Stressors  </div>
-                        <p className="card__text"></p>
+                        <div className="card__title"> Attachment Injuries  </div>
+                        <p className="card__text"> When betrayals happen to an individual during a time of need, it can lead to lowered levels of trust in relationships.</p>
                         </div>
                     </div>
                     </li>
@@ -199,8 +199,9 @@ export default function AboutMe () {
             </Container>
 		</section>
         <section id="background" className="quickLinks" data-aos="fade-in">
+            <h2 className="sectionHeader"> My Professional Background</h2>
+            <br></br>
                 <div className="servicesExplanation">
-                    <h2> My Professional Background</h2>
                     <h4>I have a Bachelor of Arts degree with a major in Psychology and a minor in Women, Gender, and Sexuality Studies from DePauw University. I have my Master of Arts degree in Couple and Family Therapy from Adler University.</h4>
                     <h4>The populations I have experience providing treatment for include individuals, couples, and families across the lifespan. I have worked in a variety of settings including group private practices, community mental health agencies, intensive outpatient, and school based. </h4>
                     <h4>I assist people through difficult life events by facilitating a variety of interventions including trauma informed, play-based, and relational activities. My goal with clients is to help them feel more empowered within their relationships with themselves and others. </h4>

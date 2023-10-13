@@ -56,9 +56,9 @@ export default function Home () {
 			</video>
 		</section>
 		<section id="servicesOfferedCards">
-            <Container fluid="sm">
+            <Container fluid>
                 <Row>
-                    <Col className="holder">
+                    <Col md={6} lg={2} className="holder">
                     <Link to='/services' className="largeLinkCard">
                         <span className="iconTitle"><img className="icon" src={indIcon} data-aos="fade-right"/>
                             <span id="title"> Individual Therapy </span>
@@ -67,7 +67,37 @@ export default function Home () {
                         <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
 			        </Link>
                     </Col>
-                    <Col  className="holder">
+                    <Col md={6} lg={2}  className="holder">
+                        <Link to="/services" className="largeLinkCard">
+                            <span className="iconTitle">
+                                <img className="icon" src={teenIcon} data-aos="fade-right"/>
+                                <span id="title"> Children's Therapy </span>
+                            </span>
+                            <h4> For my child (Ages 6-17)</h4>
+                            <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
+                        </Link>
+                    </Col>
+                    <Col md={6} lg={2}  className="holder">
+                        <Link to="/services" className="largeLinkCard">
+                            <span className="iconTitle">
+                                <img className="icon" src={teenIcon} data-aos="fade-right"/>
+                                <span id="title"> Adolescent Therapy </span>
+                            </span>
+                            <h4> For my child (Ages 6-17)</h4>
+                            <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
+                        </Link>
+                    </Col>
+                    <Col md={6} lg={2} className="holder">
+                        <Link to="/services" className="largeLinkCard">
+                            <span className="iconTitle">
+                                <img className="icon" src={adultIcon} data-aos="fade-right"/>
+                                <span id="title"> Adult Therapy </span>
+                            </span>
+                            <h4> For individuals over 18 </h4>
+                            <h4 className="hoverUnderline"> <i class="fa-solid fa-arrow-right"></i> Learn more </h4>
+                        </Link>
+                    </Col>
+                    <Col md={6} lg={2}  className="holder">
                         <Link to='/services' className="largeLinkCard">
                             <span className="iconTitle"><img className="icon" src={coupleIcon} data-aos="fade-right"/>
                                 <span id="title"> Couples Therapy </span>
@@ -76,7 +106,7 @@ export default function Home () {
                             <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
                         </Link>
                     </Col>
-                    <Col  className="holder">
+                    <Col md={6} lg={2}  className="holder">
                         <Link to="/services" className="largeLinkCard">
                             <span className="iconTitle">
                                 <img className="icon" src={familyIcon} data-aos="fade-right"/>
@@ -84,26 +114,6 @@ export default function Home () {
                             </span>
                             <h4> For my family and me </h4>
                             <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
-                        </Link>
-                    </Col>
-                    <Col  className="holder">
-                        <Link to="/services" className="largeLinkCard">
-                            <span className="iconTitle">
-                                <img className="icon" src={teenIcon} data-aos="fade-right"/>
-                                <span id="title"> Childrens Therapy </span>
-                            </span>
-                            <h4> For my child (Ages 6-17)</h4>
-                            <h4 className="hoverUnderline"> <i className="fa-solid fa-arrow-right"></i> Learn more </h4>
-                        </Link>
-                    </Col>
-                    <Col  className="holder">
-                        <Link to="/services" className="largeLinkCard">
-                            <span className="iconTitle">
-                                <img className="icon" src={adultIcon} data-aos="fade-right"/>
-                                <span id="title"> Adult Therapy </span>
-                            </span>
-                            <h4> For individuals over 18 </h4>
-                            <h4 className="hoverUnderline"> <i class="fa-solid fa-arrow-right"></i> Learn more </h4>
                         </Link>
                     </Col>
                 </Row>

@@ -127,6 +127,10 @@ body
 {
     text-decoration: none;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
 }
 .holder:hover
 {
@@ -160,12 +164,13 @@ body
 {
     margin-top: 3px;
     margin-left: 10px;
-    font-size: 1.5em;
+    font-size: 1.3rem;
     padding: 5px;
     margin-bottom: 3px;
     font-family: calmetta, sans-serif;
     font-style: normal;
     color: #243c47;
+    height: 100px;
 }
 .largeLinkCard h4
 {

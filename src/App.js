@@ -12,6 +12,7 @@ import Insurance               from './Components/Insurance';
 import Services                from './Components/Services';
 import Location                from './Components/Location';
 import Footer                  from './Components/Footer';
+import ScrollToTop             from './Components/ScrollToTop';
 
 //Import all media
 import logo from './assets/images/relationMethodLogo.svg';
@@ -41,6 +42,7 @@ function App()
   return (
     <div className="App">
       <Router>
+        <ScrollToTop />
         <nav>
           <div className="logo">
               <img id='logoSVG' src={logo} alt="Relational-Method-Logo"/>

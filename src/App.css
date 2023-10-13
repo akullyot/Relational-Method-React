@@ -142,7 +142,7 @@ nav
 }
 
 /*Stying for small screens*/
-@media screen and (max-width: 950px){
+@media screen and (max-width: 1150px){
   nav{
       position: sticky;
       z-index: 3;
@@ -315,6 +315,19 @@ h1
     color:white;
 }
 
+
+
+.insuranceBack 
+{
+    margin-top: 100px;
+    background-color: white;
+    padding-bottom: 60px;
+}
+table
+{
+  font-family: Barlow Semi Condensed,sans-serif;
+  font-weight: 600;
+}
 
 
 
