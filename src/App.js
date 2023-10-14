@@ -41,7 +41,7 @@ function App()
   };
   return (
     <div className="App">
-      <Router>
+      <Router basename='/'>
         <ScrollToTop />
         <nav>
           <div className="logo">
