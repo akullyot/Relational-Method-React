@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/relational-method/static/css/main.09b25a5e.css",
+    "main.js": "/relational-method/static/js/main.7b0a2254.js",
+    "static/media/aboutMeVideo.mp4": "/relational-method/static/media/aboutMeVideo.1755ad945d8707a3ac71.mp4",
+    "static/media/homeVideoHeader.mp4": "/relational-method/static/media/homeVideoHeader.29c7fd3ca9ff4eaa136c.mp4",
+    "static/media/servicesPageLandingVideo.mp4": "/relational-method/static/media/servicesPageLandingVideo.2ffb01148d225d435dde.mp4",
+    "static/media/homeVideoQuote.mp4": "/relational-method/static/media/homeVideoQuote.832b5472accf91b30597.mp4",
+    "static/media/office1.jpg": "/relational-method/static/media/office1.4e4ae40d01f572828deb.jpg",
+    "static/media/office2.jpg": "/relational-method/static/media/office2.533d3ca46b1027919b34.jpg",
+    "static/media/office3.jpg": "/relational-method/static/media/office3.301b22d3844de021ce72.jpg",
+    "static/media/ashleyPicRecent.jpg": "/relational-method/static/media/ashleyPicRecent.1ff484d1c7e94a18dd57.jpg",
+    "static/media/Rain-100s-1915px.svg": "/relational-method/static/media/Rain-100s-1915px.d97f74ed60c20e64f301.svg",
+    "static/media/individualIcon.png": "/relational-method/static/media/individualIcon.c920752422c11377083e.png",
+    "static/media/familyIcon.png": "/relational-method/static/media/familyIcon.4f89400e19d25d36ee95.png",
+    "static/media/relationMethodLogo.svg": "/relational-method/static/media/relationMethodLogo.39a16f3d68fdfdd6d2d7ee043fbd0f6f.svg",
+    "static/media/adultIcon.png": "/relational-method/static/media/adultIcon.7ce4fb4df102dd0e52c4.png",
+    "static/media/coupleIcon.png": "/relational-method/static/media/coupleIcon.a13d084efcd0d3b6e9b4.png",
+    "index.html": "/relational-method/index.html",
+    "main.09b25a5e.css.map": "/relational-method/static/css/main.09b25a5e.css.map",
+    "main.7b0a2254.js.map": "/relational-method/static/js/main.7b0a2254.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.09b25a5e.css",
+    "static/js/main.7b0a2254.js"
+  ]
+}
