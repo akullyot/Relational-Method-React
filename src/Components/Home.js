@@ -15,11 +15,7 @@ import AOS                 from 'aos';
 import Container           from 'react-bootstrap/Container';
 import Row                 from 'react-bootstrap/Row';
 import Col                 from 'react-bootstrap/Col';
-import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
-import 'leaflet/dist/leaflet.css';
-import icon from 'leaflet/dist/images/marker-icon.png';
-import iconShadow from 'leaflet/dist/images/marker-shadow.png';
-import L from 'leaflet';
+
 
 
 import '../videoHeader.css'
@@ -33,14 +29,7 @@ export default function Home () {
     {
         AOS.init();
     }, [])
-    //Purpose: holds the lat/long of the office
-    const position = [41.813430,-88.164620];
-    let DefaultIcon = L.icon({
-        iconUrl: icon,
-        shadowUrl: iconShadow
-    });
-    
-    L.Marker.prototype.options.icon = DefaultIcon;
+
     return(
         <div>
 		<section id="videoHeader"  data-aos="fade-in-right">
@@ -233,20 +222,6 @@ export default function Home () {
 					</div>
 				</li>
 			</ul>
-            <h2 className="sectionHeader"> Relational Method Office Address </h2>
-            <h4 > Relational Method Office <br/> 4320 Winfield Dr Suite 200 Warrenville, IL, 60555 </h4>
-
-            <MapContainer center={position} zoom={14} scrollWheelZoom={false} style={{'height': '400px', 'width':'100%', 'marginTop': '30px', "zIndex":'0'}}>
-                <TileLayer
-                attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                />
-                <Marker position={position}>
-                <Popup>
-                    Relational Method Office <br/> 4320 Winfield Dr Suite 200 Warrenville, IL, 60555
-                </Popup>
-                </Marker>
-            </MapContainer>
         </section>
         <section className='finalSectionConsult' data-aos="fade-in">
             <h2> Ready to Take on Creating a New Method of Relating? </h2>

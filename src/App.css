@@ -330,6 +330,49 @@ table
 }
 
 
+.carousel.slide
+{
+  height: 80vh;
+}
+.w-100
+{
+  height: 80vh;
+  width: 100%;
+  object-fit: cover bottom; 
+  filter: brightness(65%);
+}
+.w-100 img
+{
+  filter: brightness(65%);
+  width: 100%;
+  object-fit: cover; 
+}
+.carousel-caption h5
+{
+  text-align: center;
+  font-family: Barlow Semi Condensed,sans-serif;
+  font-weight: 700;
+  margin-top: 10px;
+  text-transform: uppercase;
+  font-size: 4.2vw;   
+  margin-bottom: 10px;  
+  padding-bottom: 20px;  
+  color: white;
+  font-weight: 900;
+}
+.carousel-caption p
+{
+  font-size: 1.4vw;  
+  margin-bottom: 0px;  
+  padding-bottom: 60px;
+  color: white;
+  font-weight: 900;
+  text-align: center;
+  font-family: Barlow Semi Condensed,sans-serif;
+  font-weight: 700;
+}
+
+
 
 
 

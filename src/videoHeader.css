@@ -519,3 +519,10 @@ background-image: url('https://images.unsplash.com/photo-1491602917301-a0d24c462
 {
     padding: 60px 0px;
 }
+
+#mapHolder
+{
+    background-color: white;
+    padding: 60px 5%;
+    margin-top: 60px;
+}
