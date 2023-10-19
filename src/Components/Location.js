@@ -2,9 +2,9 @@ import { Link }            from 'react-router-dom';
 import Carousel            from 'react-bootstrap/Carousel';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
-import icon from 'leaflet/dist/images/marker-icon.png';
-import iconShadow from 'leaflet/dist/images/marker-shadow.png';
-import L from 'leaflet';
+import icon                from 'leaflet/dist/images/marker-icon.png';
+import iconShadow          from 'leaflet/dist/images/marker-shadow.png';
+import L                   from 'leaflet';
 
 import pic1 from '../assets/images/office1.jpg';
 import pic2 from '../assets/images/office2.jpg';
@@ -32,7 +32,7 @@ export default function Location () {
                     />
                     <Carousel.Caption>
                     <h5>Relational Method Office</h5>
-                    <p>4320 Winfield Dr Suite 200 Warrenville, IL, 60555</p>
+                    <p>4320 Winfield Rd Suite 200 Warrenville, IL, 60555</p>
                     </Carousel.Caption>
                 </Carousel.Item>
                 <Carousel.Item>
@@ -43,7 +43,7 @@ export default function Location () {
                     />
                     <Carousel.Caption>
                     <h5>Relational Method Office</h5>
-                    <p>4320 Winfield Dr Suite 200 Warrenville, IL, 60555</p>
+                    <p>4320 Winfield Rd Suite 200 Warrenville, IL, 60555</p>
                     </Carousel.Caption>
                 </Carousel.Item>
                 <Carousel.Item>
@@ -55,7 +55,7 @@ export default function Location () {
                     <Carousel.Caption>
                     <h5>Relational Method Office</h5>
                     <p>
-                        4320 Winfield Dr Suite 200 Warrenville, IL, 60555
+                        4320 Winfield Rd Suite 200 Warrenville, IL, 60555
                     </p>
                     </Carousel.Caption>
                 </Carousel.Item>
@@ -72,7 +72,7 @@ export default function Location () {
                     />
                     <Marker position={position}>
                     <Popup>
-                        Relational Method Office <br/> 4320 Winfield Dr Suite 200 Warrenville, IL, 60555
+                        Relational Method Office <br/> 4320 Winfield Rd Suite 200 Warrenville, IL, 60555
                     </Popup>
                     </Marker>
                 </MapContainer>
