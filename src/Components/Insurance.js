@@ -12,7 +12,7 @@ export default function Insurance () {
             <section id="insurance" data-aos="fade-in">
                 <div className="insuranceBack">
                 <h2 class="sectionHeader" style={{'marginTop':'-50px', 'marginBottom' : '50px'}}> Insurance and Rates</h2>
-                <h2 style={{'textAlign':'center'}}> I am in-network provider for BCBS PPO & Choice plans, and also offer self pay options.</h2>
+                <h2 style={{'textAlign':'center'}}> I am in-network provider for BCBS PPO & Choice plans, United Healthcare, and also offer self pay options.</h2>
                 <h4 style={{'textAlign':'center'}}> As per the <a href='https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/no-surprises-act'> No Surpise Act </a>, you have the right to recieve a Good Faith estimate of what your services may cost.</h4>
                 </div>
 
