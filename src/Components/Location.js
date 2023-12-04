@@ -63,7 +63,7 @@ export default function Location () {
             </div>
             <section id="mapHolder">
             <h2 className="sectionHeader"> Relational Method Office Address </h2>
-                <h4 > Relational Method Office <br/> 4320 Winfield Dr Suite 200 Warrenville, IL, 60555 </h4>
+                <h4 > Relational Method Office <br/> 4320 Winfield Rd Suite 200 Warrenville, IL, 60555 </h4>
 
                 <MapContainer center={position} zoom={14} scrollWheelZoom={false} style={{'height': '400px', 'width':'100%', 'marginTop': '30px', "zIndex":'0'}}>
                     <TileLayer
