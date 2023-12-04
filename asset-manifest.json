@@ -1,27 +1,27 @@
 {
   "files": {
-    "main.css": "/Relational-Method-React/static/css/main.0a8b9344.css",
-    "main.js": "/Relational-Method-React/static/js/main.e9533767.js",
-    "static/media/aboutMeVideo.mp4": "/Relational-Method-React/static/media/aboutMeVideo.1755ad945d8707a3ac71.mp4",
-    "static/media/homeVideoHeader.mp4": "/Relational-Method-React/static/media/homeVideoHeader.29c7fd3ca9ff4eaa136c.mp4",
-    "static/media/servicesPageLandingVideo.mp4": "/Relational-Method-React/static/media/servicesPageLandingVideo.2ffb01148d225d435dde.mp4",
-    "static/media/homeVideoQuote.mp4": "/Relational-Method-React/static/media/homeVideoQuote.832b5472accf91b30597.mp4",
-    "static/media/office1.jpg": "/Relational-Method-React/static/media/office1.4e4ae40d01f572828deb.jpg",
-    "static/media/office2.jpg": "/Relational-Method-React/static/media/office2.533d3ca46b1027919b34.jpg",
-    "static/media/office3.jpg": "/Relational-Method-React/static/media/office3.301b22d3844de021ce72.jpg",
-    "static/media/ashleyPicRecent.jpg": "/Relational-Method-React/static/media/ashleyPicRecent.1ff484d1c7e94a18dd57.jpg",
-    "static/media/Rain-100s-1915px.svg": "/Relational-Method-React/static/media/Rain-100s-1915px.d97f74ed60c20e64f301.svg",
-    "static/media/individualIcon.png": "/Relational-Method-React/static/media/individualIcon.c920752422c11377083e.png",
-    "static/media/familyIcon.png": "/Relational-Method-React/static/media/familyIcon.4f89400e19d25d36ee95.png",
-    "static/media/relationMethodLogo.svg": "/Relational-Method-React/static/media/relationMethodLogo.39a16f3d68fdfdd6d2d7ee043fbd0f6f.svg",
-    "static/media/adultIcon.png": "/Relational-Method-React/static/media/adultIcon.7ce4fb4df102dd0e52c4.png",
-    "static/media/coupleIcon.png": "/Relational-Method-React/static/media/coupleIcon.a13d084efcd0d3b6e9b4.png",
-    "index.html": "/Relational-Method-React/index.html",
-    "main.0a8b9344.css.map": "/Relational-Method-React/static/css/main.0a8b9344.css.map",
-    "main.e9533767.js.map": "/Relational-Method-React/static/js/main.e9533767.js.map"
+    "main.css": "/static/css/main.d09a5894.css",
+    "main.js": "/static/js/main.79426b18.js",
+    "static/media/aboutMeVideo.mp4": "/static/media/aboutMeVideo.1755ad945d8707a3ac71.mp4",
+    "static/media/homeVideoHeader.mp4": "/static/media/homeVideoHeader.29c7fd3ca9ff4eaa136c.mp4",
+    "static/media/servicesPageLandingVideo.mp4": "/static/media/servicesPageLandingVideo.2ffb01148d225d435dde.mp4",
+    "static/media/homeVideoQuote.mp4": "/static/media/homeVideoQuote.832b5472accf91b30597.mp4",
+    "static/media/office1.jpg": "/static/media/office1.4e4ae40d01f572828deb.jpg",
+    "static/media/office2.jpg": "/static/media/office2.533d3ca46b1027919b34.jpg",
+    "static/media/office3.jpg": "/static/media/office3.301b22d3844de021ce72.jpg",
+    "static/media/ashleyPicRecent.jpg": "/static/media/ashleyPicRecent.1ff484d1c7e94a18dd57.jpg",
+    "static/media/Rain-100s-1915px.svg": "/static/media/Rain-100s-1915px.d97f74ed60c20e64f301.svg",
+    "static/media/individualIcon.png": "/static/media/individualIcon.c920752422c11377083e.png",
+    "static/media/familyIcon.png": "/static/media/familyIcon.4f89400e19d25d36ee95.png",
+    "static/media/relationMethodLogo.svg": "/static/media/relationMethodLogo.39a16f3d68fdfdd6d2d7ee043fbd0f6f.svg",
+    "static/media/adultIcon.png": "/static/media/adultIcon.7ce4fb4df102dd0e52c4.png",
+    "static/media/coupleIcon.png": "/static/media/coupleIcon.a13d084efcd0d3b6e9b4.png",
+    "index.html": "/index.html",
+    "main.d09a5894.css.map": "/static/css/main.d09a5894.css.map",
+    "main.79426b18.js.map": "/static/js/main.79426b18.js.map"
   },
   "entrypoints": [
-    "static/css/main.0a8b9344.css",
-    "static/js/main.e9533767.js"
+    "static/css/main.d09a5894.css",
+    "static/js/main.79426b18.js"
   ]
 }
