@@ -7,14 +7,10 @@ import Container                  from 'react-bootstrap/Container';
 import Row                        from 'react-bootstrap/Row';
 import Col                        from 'react-bootstrap/Col';
 
-//Import all needed CSS Pages
-import '../Form.css';
-
-
 
 
 export default function Contact () {
-    let email = "ashleyu@relationalmethod.com";
+    const email = "ashleyu@relationalmethod.com";
     //State variables
     const form = useRef();
     //First Name
@@ -31,7 +27,7 @@ export default function Contact () {
     {
         event.preventDefault();
 
-        emailjs.sendForm('service_f4cpv2e', 'template_e4unwj7', form.current, '-2oo8cPvbwbNDZG4K')
+        emailjs.sendForm('service_f4cpv2e', 'template_e4unwj7', form.current, 'DvBIO8QTsg6p8V3cN')
         .then((result) => 
         {
             //TODO give a success popup
@@ -48,9 +44,9 @@ export default function Contact () {
     return (
         <div id="contactWrapper">
             <ToastContainer/>
-            <section id="formHolder">
+            <section className="formHolder">
                 <form id="scheduleConsultForm" ref={form} onSubmit={handleSendEmail}>
-                <h1 id="formTitle"> Schedule A Free, 15 Minute Consultation</h1>
+                <h2 className="formTitle"> Schedule A Free, 15 Minute Consultation</h2>
                     <Container>
                         <Row>
                             <Col md={12} lg={7} id="formFields">                        
@@ -121,3 +117,4 @@ export default function Contact () {
     )
       
 };
+  
