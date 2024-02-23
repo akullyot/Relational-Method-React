@@ -1,27 +1,34 @@
 {
   "files": {
-    "main.css": "/static/css/main.d09a5894.css",
-    "main.js": "/static/js/main.79426b18.js",
+    "main.css": "/static/css/main.73a37bf6.css",
+    "main.js": "/static/js/main.792e1cf0.js",
     "static/media/aboutMeVideo.mp4": "/static/media/aboutMeVideo.1755ad945d8707a3ac71.mp4",
     "static/media/homeVideoHeader.mp4": "/static/media/homeVideoHeader.29c7fd3ca9ff4eaa136c.mp4",
     "static/media/servicesPageLandingVideo.mp4": "/static/media/servicesPageLandingVideo.2ffb01148d225d435dde.mp4",
     "static/media/homeVideoQuote.mp4": "/static/media/homeVideoQuote.832b5472accf91b30597.mp4",
+    "static/media/telehealth.jpg": "/static/media/telehealth.7987a2a294e417535343.jpg",
     "static/media/office1.jpg": "/static/media/office1.4e4ae40d01f572828deb.jpg",
     "static/media/office2.jpg": "/static/media/office2.533d3ca46b1027919b34.jpg",
     "static/media/office3.jpg": "/static/media/office3.301b22d3844de021ce72.jpg",
+    "static/media/clinicalApproaches.png": "/static/media/clinicalApproaches.fa1c84634db4b21fbf85.png",
+    "static/media/aboutMePhilosophyFinal.png": "/static/media/aboutMePhilosophyFinal.06e715fef4232d75cbae.png",
     "static/media/ashleyPicRecent.jpg": "/static/media/ashleyPicRecent.1ff484d1c7e94a18dd57.jpg",
-    "static/media/Rain-100s-1915px.svg": "/static/media/Rain-100s-1915px.d97f74ed60c20e64f301.svg",
-    "static/media/individualIcon.png": "/static/media/individualIcon.c920752422c11377083e.png",
+    "static/media/relationMethodLogo.png": "/static/media/relationMethodLogo.e6c259daeeaf5e154735.png",
+    "static/media/insuranceBackground.png": "/static/media/insuranceBackground.41eb65db2bd2f928bb7f.png",
+    "static/media/background.png": "/static/media/background.4d4a6890b486c42aef9f.png",
+    "static/media/areasOfFocusFinal.png": "/static/media/areasOfFocusFinal.2a3fc78b7cbf396e5bfe.png",
+    "static/media/readingHamburgerFamily.png": "/static/media/readingHamburgerFamily.e29774b56b70c07a10d8.png",
+    "static/media/footerGraphic2.png": "/static/media/footerGraphic2.56dd80bfa565852dc95f.png",
+    "static/media/readingHamburgerWomen.png": "/static/media/readingHamburgerWomen.88497ec7ce79ee8ef528.png",
     "static/media/familyIcon.png": "/static/media/familyIcon.4f89400e19d25d36ee95.png",
-    "static/media/relationMethodLogo.svg": "/static/media/relationMethodLogo.39a16f3d68fdfdd6d2d7ee043fbd0f6f.svg",
     "static/media/adultIcon.png": "/static/media/adultIcon.7ce4fb4df102dd0e52c4.png",
     "static/media/coupleIcon.png": "/static/media/coupleIcon.a13d084efcd0d3b6e9b4.png",
     "index.html": "/index.html",
-    "main.d09a5894.css.map": "/static/css/main.d09a5894.css.map",
-    "main.79426b18.js.map": "/static/js/main.79426b18.js.map"
+    "main.73a37bf6.css.map": "/static/css/main.73a37bf6.css.map",
+    "main.792e1cf0.js.map": "/static/js/main.792e1cf0.js.map"
   },
   "entrypoints": [
-    "static/css/main.d09a5894.css",
-    "static/js/main.79426b18.js"
+    "static/css/main.73a37bf6.css",
+    "static/js/main.792e1cf0.js"
   ]
 }
