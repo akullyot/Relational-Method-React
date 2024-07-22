@@ -112,9 +112,95 @@ $numberOfServices: 6;
 
 
         }
-
     }
 }
+.fullSizeLinkCard{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: vars.$purple;
+    font-family: vars.$sansFont;
+    border: 2px solid vars.$darkGrey;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: vars.$platinum;
+    height: 170px;
+    -webkit-box-shadow: 0 10px 6px -6px #777;
+    -moz-box-shadow: 0 10px 6px -6px #777;
+         box-shadow: 0 10px 6px -6px #777;
+    .iconTitle{
+        padding: 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        img{
+            width: calc(2rem + 10px);
+            -webkit-filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
+            filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
+            border-radius: 30px;
+            border: 2px solid black;
+            padding: 5px;
+        };
+        span{
+            padding-left: 10px;
+            font-size: larger;
+            position: relative;
+            &::after{
+                content: '';
+                position: absolute;
+                width: 100%;
+                transform: scaleX(0);
+                height: 2px;
+                bottom: 0;
+                left: 0;
+                background-color: vars.$purple;
+                transform-origin: bottom right;
+                transition: transform 0.25s ease-out;
+            }
+        }
+    }
+    span{
+        padding: 10px 20px;
+        margin-left: 10px;
+        h5{
+            font-size: 1rem;
+            font-family: vars.$serifFont;
+            font-weight: bold;
+        }
+        .hoverUnderline{
+            span{
+                position: relative;
+                width: fit-content;
+                font-size: 1.1rem;
+            }
+            i{
+                margin-top: 10px;
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+        }
+    }
+    &:hover{
+        box-shadow: none;
+        background-color: white;
+        .iconTitle{
+            span{
+                //on hover provide an animation effect of underlining
+                color: vars.$purple;
+                font-weight: bold;
+                &::after{
+                    transform: scaleX(1);
+                    transform-origin: bottom left;
+                }
+
+            }
+        }
+    }
+
+
+}
+
 @media (max-width: 1900px) {
     .iconTitle{
         span{

@@ -2,13 +2,15 @@
 import { HashLink } from 'react-router-hash-link'; 
 
 //Import all used media
-import headerVideo from '../../Assets/Videos/homeVideoHeader.mp4';
-import QuoteVideo  from  '../../Assets/Videos/homeVideoQuote.mp4';
+import headerVideo from '../../Assets/Videos/homeVideoHeader.mp4'
+import QuoteVideo  from  '../../Assets/Videos/homeVideoQuote.mp4'
 import aduIcon     from  '../../Assets/Images/Icons/adultIcon.png'
 import chiIcon     from  '../../Assets/Images/Icons/teenIcon.png'
-import adoIcon     from  '../../Assets/Images/Icons/adultIcon.png'
-import couIcon     from  '../../Assets/Images/Icons/coupleIcon.png'
-import famIcon     from  '../../Assets/Images/Icons/familyIcon.png'
+//import adoIcon     from  '../../Assets/Images/Icons/adultIcon.png'
+import couIcon         from  '../../Assets/Images/Icons/coupleIcon.png'
+import famIcon         from  '../../Assets/Images/Icons/familyIcon.png'
+import emdrIcon        from '../../Assets/Images/Icons/emdrIcon.png'
+import supervisionIcon from '../../Assets/Images/Icons/supervisionIcon.png'
 
 //Import reused components
 import VideoSection    from '../ReusedSections/VideoSection';
@@ -34,7 +36,7 @@ export default function Home() {
         {icon: aduIcon, title: "Adult Therapy",      description: 'For adults' , linkPath:'/services/#adultIndividualTherapy'},
         {icon: chiIcon, title: "Children's Therapy", description: 'For my child (ages 6-12)' , linkPath:'/services/#childAndAdolescentTherapy'},
         {icon: chiIcon, title: "Adolescent Therapy", description: 'For my teenager (ages 12-17)' , linkPath:'/services/#childAndAdolescentTherapy'},
-        {icon: aduIcon, title: "Individual Therapy", description: 'For myself' , linkPath:'/services/#individualTherapy'},
+        {icon: emdrIcon, title: "EMDR Therapy",       description: 'A specialized therapy approach' , linkPath:'/services/#emdrTherapy'},
         {icon: couIcon, title: "Couple's Therapy",   description: 'For my partner/s and me' , linkPath:'/services/#couplesTherapy'},
         {icon: famIcon, title: "Family Therapy",     description: 'For my family and me' , linkPath:'/services/#familyTherapy'},
     ];
@@ -74,6 +76,7 @@ export default function Home() {
         linkPath:"/aboutMe/#aboutAshley",
         cardDivId:"aboutMeApproachCard"}
     ];
+
     const locationImageCardData = [
       { image:'cardImage locationTelehealthImage', 
         title:"Telehealth:", 
@@ -95,6 +98,17 @@ export default function Home() {
           <ul id='homeServicesLinksList'>
             {mappedLinksListData}
           </ul>
+          <HashLink to= "/supervision/#" className= 'fullSizeLinkCard'>
+            <span className="iconTitle">
+              <img className="icon" src= {supervisionIcon} data-aos="fade-right"/>
+              <span> Clinical Supervision </span>
+            </span>
+            <span className='description'>
+              <h5> For fellow therapists looking for systemic supervision </h5>
+              <h4 className="hoverUnderline" data-aos="fade-right"> <i className="fa-solid fa-arrow-right"></i><span>  Learn more </span> </h4 >
+            </span>
+          </HashLink>
+
         </section>
         <section id="homeFounderInformation"  data-aos="fade-up">
           <div id='homeFounderPicture'>

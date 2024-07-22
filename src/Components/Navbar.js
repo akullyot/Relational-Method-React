@@ -42,6 +42,8 @@ export default function Navbar(){
                 <img id='hamburgerGraphicRight' src={hamburgerGraphicRight} alt="womenReading" className={linksFading ? 'imageFading' : null}/>   
                 <li  className={linksFading ? 'fading': null} ><NavHashLink  className='navLink' to='/aboutme/#' >About Me</NavHashLink></li>
                 <li  className={linksFading ? 'fading': null} ><NavHashLink  className='navLink' to='/services/#' >Services</NavHashLink></li>
+                <li  className={linksFading ? 'fading': null} ><NavHashLink  className='navLink' to='/supervision/#' >Supervision</NavHashLink></li>
+
                 <li   className={linksFading ? 'fading': null}><NavHashLink  className='navLink' to='/location/#' >Location</NavHashLink></li>
                 <li  className={linksFading ? 'fading': null} ><NavHashLink  className='navLink' to='/insurance/#' >Insurance/Rates</NavHashLink></li>
                 <li  className={linksFading ? 'fading': null} ><NavHashLink className='navLink navButton' id='contact' to='/contact/#' >Contact</NavHashLink></li>

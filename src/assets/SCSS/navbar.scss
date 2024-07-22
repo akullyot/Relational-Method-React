@@ -163,7 +163,8 @@ nav{
         padding: 0 0.4vw;
         padding-left: 0;
         margin: 0;
-        justify-content: space-evenly;
+        justify-content: space-around;
+
         align-items: center;
     };
     //The hamburger that only shows at small enough screen width
@@ -184,8 +185,10 @@ nav{
     .hiddenImage{
         display: none;
     }
+
+
     /*Stying for small screens*/
-    @media (max-width: 1150px){
+    @media (max-width: 1364px){
         .hamburger{
             display:block;
             position: absolute;
@@ -214,7 +217,7 @@ nav{
             margin-top: 4rem;
             left: 0px;
             background: vars.$white;
-            height: 500vh;
+            height: 60vh !important;
             width: 100%;
             flex-direction: column;
             transition: all 1s ease-out;
@@ -225,6 +228,7 @@ nav{
                 height: 100vh;
                 opacity: 1;
             }
+
             //all contained links are 0 until opened
             li{
                 opacity: 0;
@@ -238,17 +242,17 @@ nav{
 //handling images in hamburger section
 #hamburgerGraphicRight, #hamburgerGraphicLeft{
     display: none;
-    height: 10vh;
+    height: 5vh;
     -webkit-filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
     filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
 }
 #hamburgerGraphicRight{
     bottom: calc(10px + 12vh);
-    left: 100px;
+    left: 20px;
 }
 #hamburgerGraphicLeft{
     top: calc(10px + 10vh);
-    right: 100px;
+    right: 20px;
 }
 .imageFading{
     display: inline-block !important;
@@ -271,11 +275,11 @@ nav{
 @media (max-width: 624px){
     #hamburgerGraphicRight{
         bottom: calc(10px + 12vh);
-        left: 40px;
+        left: 20px;
     }
     #hamburgerGraphicLeft{
         top: calc(10px + 10vh);
-        right: 40px;
+        right: 20px;
     }
 }
 @media (max-width: 502px){

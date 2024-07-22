@@ -171,7 +171,7 @@ nav .linkHolder {
   padding: 0 0.4vw;
   padding-left: 0;
   margin: 0;
-  justify-content: space-evenly;
+  justify-content: space-around;
   align-items: center;
 }
 nav .hamburger div {
@@ -190,7 +190,7 @@ nav .hamburger {
 nav .hiddenImage {
   display: none;
 }
-@media (max-width: 1150px) {
+@media (max-width: 1364px) {
   nav {
     /*Animating Hamburger Icon on Click*/
   }
@@ -221,7 +221,7 @@ nav .hiddenImage {
     margin-top: 4rem;
     left: 0px;
     background: #f4f0f5;
-    height: 500vh;
+    height: 60vh !important;
     width: 100%;
     flex-direction: column;
     transition: all 1s ease-out;
@@ -243,19 +243,19 @@ nav .hiddenImage {
 
 #hamburgerGraphicRight, #hamburgerGraphicLeft {
   display: none;
-  height: 10vh;
+  height: 5vh;
   -webkit-filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
   filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
 }
 
 #hamburgerGraphicRight {
   bottom: calc(10px + 12vh);
-  left: 100px;
+  left: 20px;
 }
 
 #hamburgerGraphicLeft {
   top: calc(10px + 10vh);
-  right: 100px;
+  right: 20px;
 }
 
 .imageFading {
@@ -277,11 +277,11 @@ nav .hiddenImage {
 @media (max-width: 624px) {
   #hamburgerGraphicRight {
     bottom: calc(10px + 12vh);
-    left: 40px;
+    left: 20px;
   }
   #hamburgerGraphicLeft {
     top: calc(10px + 10vh);
-    right: 40px;
+    right: 20px;
   }
 }
 @media (max-width: 502px) {
@@ -640,6 +640,85 @@ nav .hiddenImage {
   transform-origin: bottom left;
 }
 
+.fullSizeLinkCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #6B2D5C;
+  font-family: Poppins, sans-serif;
+  border: 2px solid #9b9898;
+  margin: 10px;
+  border-radius: 20px;
+  background-color: #E5E6E4;
+  height: 170px;
+  -webkit-box-shadow: 0 10px 6px -6px #777;
+  -moz-box-shadow: 0 10px 6px -6px #777;
+  box-shadow: 0 10px 6px -6px #777;
+}
+.fullSizeLinkCard .iconTitle {
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.fullSizeLinkCard .iconTitle img {
+  width: calc(2rem + 10px);
+  -webkit-filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
+  filter: invert(37%) sepia(15%) saturate(1045%) hue-rotate(262deg) brightness(88%) contrast(89%);
+  border-radius: 30px;
+  border: 2px solid black;
+  padding: 5px;
+}
+.fullSizeLinkCard .iconTitle span {
+  padding-left: 10px;
+  font-size: larger;
+  position: relative;
+}
+.fullSizeLinkCard .iconTitle span::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #6B2D5C;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.fullSizeLinkCard span {
+  padding: 10px 20px;
+  margin-left: 10px;
+}
+.fullSizeLinkCard span h5 {
+  font-size: 1rem;
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+}
+.fullSizeLinkCard span .hoverUnderline span {
+  position: relative;
+  width: fit-content;
+  font-size: 1.1rem;
+}
+.fullSizeLinkCard span .hoverUnderline i {
+  margin-top: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.fullSizeLinkCard:hover {
+  box-shadow: none;
+  background-color: white;
+}
+.fullSizeLinkCard:hover .iconTitle span {
+  color: #6B2D5C;
+  font-weight: bold;
+}
+.fullSizeLinkCard:hover .iconTitle span::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
 @media (max-width: 1900px) {
   .iconTitle span {
     padding-left: 0px !important;
@@ -834,10 +913,6 @@ nav .hiddenImage {
     font-size: 1.3rem !important;
     margin-left: 0px !important;
   }
-}
-#homeAboutMeQuickLinks {
-  width: 95%;
-  margin: auto;
 }
 #homeAboutMeQuickLinks .sectionTitle {
   font-family: Poppins, sans-serif;

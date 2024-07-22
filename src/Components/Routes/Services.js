@@ -156,6 +156,49 @@ export default function Services() {
             </div>
         </div>
       </div>
+      <div className='textAndCarousel' id="emdrTherapy">
+        <div className='carouselHalfWidth'>
+        <Carousel className='halfCarousel'>
+                <Carousel.Item>
+                    <img
+                    src="https://images.pexels.com/photos/4823600/pexels-photo-4823600.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    />
+                </Carousel.Item>
+            </Carousel>
+        </div>
+        <div className='textHalfWidth'>
+          <h2> EMDR Therapy</h2>
+          <div className='text'>
+          <p>
+            <span className='tab'></span>
+            Everyone deserves to not be alone during stressful times in their lives. They deserve someone who will be there to help them process through difficult events and find ways to cope with the resulting feelings.
+          </p>
+          <p>
+            <span className='tab'></span>
+            Eye Movement Desensitization and Reprocessing Therapy (EMDR) is a type of therapy that can help kids, teens, and adults after they have gone through one or many stressful life events. These events might include moments where a person witnessed or directly experienced fear for the safety of themselves or others. Moments where a person experienced a loss of control, power, authenticity, and connection in one or many relationships can also fall under stressful life events. 
+          </p>
+          <p>
+          <span className='tab'></span>
+          EMDR can help with processing intense emotions, along with reframing unhelpful thoughts, and decreasing levels of distress from the associated memories. It can also help with diminishing uncomfortable body sensations such as shakiness, jitters, stomach aches, headaches, and pain when reminded of the events.
+          </p>
+          <p>
+          <span className='tab'></span>
+          EMDR works when therapists have their clients name memories from the stressful experience that feels “stuck” in the mind or body. Then simultaneously, the therapist uses bilateral stimulation as the client is directed to focus on the memory that feels “stuck.” That bilateral stimulation can be done with back and forth eye motions, body taps, and buzzer sensations, along with sounds in the ears that move from right to left. Through the use of this bilateral stimulation, clients are able to process their emotions, body sensations, and thoughts in a new way that allows for more helpful beliefs and coping to emerge. People are often reported to feel relief during and after the process. 
+
+          </p>
+          <p>
+          <span className='tab'></span>
+          EMDR has eight phases that clients can complete over time. The phases first focus on gathering information and resources so that clients can identify supports as they move into processing “stuck” memories. Once a memory no longer feels “stuck”, the therapist assists the client in finding options that continue to help them feel empowered, safe, and connected in their everyday lives.
+
+          </p>
+          <p>
+          <span className='tab'></span>
+          If you are interested in learning more about the EMDR therapy process or starting your journey of exploring this type of service, you can schedule a free 15 minute phone consultation with me. 
+
+          </p>
+          </div>
+        </div>
+      </div>
       <div className='textAndCarousel' id="couplesTherapy">
         <div className='carouselHalfWidth'>
           <Carousel className='halfCarousel'>

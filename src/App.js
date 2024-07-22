@@ -7,6 +7,7 @@ import Home                    from './Components/Routes/Home';
 import AboutMe                 from './Components/Routes/AboutMe';
 import Contact                 from './Components/Routes/Contact';
 import Insurance               from './Components/Routes/Insurance';
+import Supervision             from './Components/Routes/Supervision'
 import Services                from './Components/Routes/Services';
 import Location                from './Components/Routes/Location';
 import Navbar                  from './Components/Navbar';
@@ -26,13 +27,14 @@ export default function App() {
       <Router basename='/'>
         <Navbar/>
         <Routes>
-          <Route path='/'          element={<Home />}/>
-          <Route path='/aboutme'   element={<AboutMe />}/>
-          <Route path='/services'  element={<Services />}/>
-          <Route path='/location'  element={<Location />}/>
-          <Route path='/insurance' element={<Insurance />}/>
-          <Route path='/contact'   element={<Contact />}/>
-          <Route path= "*"         element={<Navigate to="/" replace />}/>
+          <Route path='/'            element={<Home />}/>
+          <Route path='/aboutme'     element={<AboutMe />}/>
+          <Route path='/services'    element={<Services />}/>
+          <Route path='/supervision' element={<Supervision />}/>
+          <Route path='/location'    element={<Location />}/>
+          <Route path='/insurance'   element={<Insurance />}/>
+          <Route path='/contact'     element={<Contact />}/>
+          <Route path= "*"           element={<Navigate to="/" replace />}/>
         </Routes>
         <Footer/>
       </Router>

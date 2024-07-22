@@ -52,23 +52,31 @@ export default function Footer() {
                     <div className='subLinks'>
                         <p>
                             <i className="fa-solid fa-hand-holding-heart"></i>
-                            <HashLink  to='/services'> Individual Therapy</HashLink>
+                            <HashLink  to='/services/#individualTherapy'> Individual Therapy</HashLink>
                         </p>
                         <p>
                             <i className="fa-solid fa-child"></i>
-                            <HashLink  to='/services'> Child and Adolescent Therapy</HashLink>
+                            <HashLink  to='/services/#childAndAdolescentTherapy'> Child and Adolescent Therapy</HashLink>
                         </p>
                         <p>
                             <i className="fa-solid fa-person"></i>
-                            <HashLink  to='/services'> Adult Therapy</HashLink>
+                            <HashLink  to='/services/#adultIndividualTherapy'> Adult Therapy</HashLink>
+                        </p>
+                        <p>
+                            <i className="fa-solid fa-eye"></i>
+                            <HashLink  to='/services/#emdrTherapy'> EMDR Therapy</HashLink>
                         </p>
                         <p> 
                             <i className="fa-solid fa-hand-holding-hand"></i>
-                            <HashLink  to='/services'> Couples Therapy</HashLink>
+                            <HashLink  to='/services/#couplesTherapy'> Couples Therapy</HashLink>
                         </p>
                         <p> 
                             <i className="fa-solid fa-people-group"></i>
-                            <HashLink  to='/services'> Family Therapy</HashLink>
+                            <HashLink  to='/services/#familyTherapy'> Family Therapy</HashLink>
+                        </p>
+                        <p>
+                            <i className="fa-solid fa-book"></i>
+                            <HashLink  to='/supervision/#'> Supervision for Fellow Therapists</HashLink>
                         </p>
                     </div>
 

@@ -167,8 +167,6 @@
 
 //Image card Component styled specifically for homepage
 #homeAboutMeQuickLinks{
-    width: 95%;
-    margin: auto;
    .sectionTitle{
         @include mixin.sectionTitle();
     }
