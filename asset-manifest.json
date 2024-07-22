@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.73a37bf6.css",
-    "main.js": "/static/js/main.792e1cf0.js",
+    "main.css": "/static/css/main.e5965ce3.css",
+    "main.js": "/static/js/main.8bfcb36d.js",
     "static/media/aboutMeVideo.mp4": "/static/media/aboutMeVideo.1755ad945d8707a3ac71.mp4",
     "static/media/homeVideoHeader.mp4": "/static/media/homeVideoHeader.29c7fd3ca9ff4eaa136c.mp4",
     "static/media/servicesPageLandingVideo.mp4": "/static/media/servicesPageLandingVideo.2ffb01148d225d435dde.mp4",
@@ -21,14 +21,15 @@
     "static/media/footerGraphic2.png": "/static/media/footerGraphic2.56dd80bfa565852dc95f.png",
     "static/media/readingHamburgerWomen.png": "/static/media/readingHamburgerWomen.88497ec7ce79ee8ef528.png",
     "static/media/familyIcon.png": "/static/media/familyIcon.4f89400e19d25d36ee95.png",
+    "static/media/supervisionIcon.png": "/static/media/supervisionIcon.930ff5b0e8446a2b8940.png",
     "static/media/adultIcon.png": "/static/media/adultIcon.7ce4fb4df102dd0e52c4.png",
     "static/media/coupleIcon.png": "/static/media/coupleIcon.a13d084efcd0d3b6e9b4.png",
     "index.html": "/index.html",
-    "main.73a37bf6.css.map": "/static/css/main.73a37bf6.css.map",
-    "main.792e1cf0.js.map": "/static/js/main.792e1cf0.js.map"
+    "main.e5965ce3.css.map": "/static/css/main.e5965ce3.css.map",
+    "main.8bfcb36d.js.map": "/static/js/main.8bfcb36d.js.map"
   },
   "entrypoints": [
-    "static/css/main.73a37bf6.css",
-    "static/js/main.792e1cf0.js"
+    "static/css/main.e5965ce3.css",
+    "static/js/main.8bfcb36d.js"
   ]
 }
