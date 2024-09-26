@@ -7,7 +7,7 @@ export default function Insurance() {
       <div className="App">
           <section id='insuranceHeader' data-aos="fade-in">
             <h2> Insurance and Rates </h2>
-            <h4 > I am in-network provider for BCBS PPO & Choice plans, United Healthcare, and also offer self pay options.</h4>
+            <h4 > I am in-network provider for BCBS PPO & Choice plans, United Healthcare, as well as most Aetna and Signa PPO plans. I also offer self pay options.</h4>
             <h4> As per the <a href='https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/no-surprises-act'> No Surpise Act </a>, you have the right to recieve a Good Faith estimate of what your services may cost.</h4>
         </section>
         <section id="insuranceTable">
